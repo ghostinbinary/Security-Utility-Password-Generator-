@@ -8,6 +8,10 @@ A modern, secure, and user-friendly password generator built with vanilla HTML, 
 ![Password Generator Screenshot](screenshot.png)
 
 
+## Live Demo
+Try Now: [Live Demo](https://ghostinbinary.github.io/Security-Utility-Password-Generator-/)
+
+
 ## Features
 
 -  **Customizable Length** - Generate passwords from 4 to 32 characters
@@ -50,5 +54,6 @@ A modern, secure, and user-friendly password generator built with vanilla HTML, 
 - Clone this repository
 git clone https://github.com/ghostinbinary/Security-Utility-Password-Generator-.git
 - Open index.html in your browser
+
 
 ⭐ Star this repo if you find it helpful!
